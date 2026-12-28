@@ -183,7 +183,7 @@ export default function App() {
       <aside className={`sidebar ${sidebarOpen ? '' : 'sidebar-collapsed'}`}>
         <div className="brand-row">
           <div className="logo-mark"><BookOpen size={21} strokeWidth={2.1} /></div>
-          <div className="brand-name">PDF<span>Mind</span><small>RAG playground</small></div>
+          <div className="brand-name">PDFMind<small>Local research desk</small></div>
           <button className="icon-button collapse-button" title="Collapse sidebar" onClick={() => setSidebarOpen(false)}>
             <PanelLeftClose size={19} />
           </button>
@@ -196,7 +196,7 @@ export default function App() {
         <input ref={fileInput} hidden type="file" accept="application/pdf,.pdf"
           onChange={(event) => uploadFile(event.target.files?.[0])} />
 
-        <div className="sidebar-section-label">YOUR DOCUMENTS <span>{documents.length}</span></div>
+        <div className="sidebar-section-label">LIBRARY <span>{documents.length}</span></div>
         <div className="document-list">
           {documents.length === 0 && <p className="document-hint">Uploaded PDFs will appear here.</p>}
           {documents.map((doc) => (
